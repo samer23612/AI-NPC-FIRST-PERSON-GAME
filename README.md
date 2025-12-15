@@ -1,6 +1,8 @@
-==================================================
-AI NPC FIRST-PERSON GAME (UNITY)
-==================================================
+=====================================
+
+AI NPC FIRST-PERSON GAME by Unity6.2
+
+=====================================
 
 This project is a first-person Unity game featuring intelligent NPCs
 that players can interact with through text-based dialogue.
@@ -40,24 +42,43 @@ PROJECT STRUCTURE
 --------------------------------------------------
 
 Assets/
+
  ├── Scripts/
+ 
  │    ├── Player/
+ 
  │    │    ├── FPSController.cs
+ 
  │    │    ├── PlayerInteract.cs
+ 
  │    │    └── PlayerLock.cs
+ 
  │    ├── NPC/
+ 
  │    │    ├── NPCGuardAI.cs
+ 
  │    │    ├── NPCDialogue.cs
+ 
  │    │    ├── NPCGeneralChat.cs
+ 
  │    │    ├── NPCLookAt.cs
+ 
  │    │    └── NPCVoice.cs
+ 
  │    ├── UI/
+ 
  │    │    └── DialogueUI.cs
+ 
  │    ├── AI/
+ 
  │    │    └── OpenAIResponsesClient.cs
+ 
  │    └── QuestManager.cs
+ 
  ├── Audio/
+ 
  │    └── npc_blip.wav
+ 
  └── Scenes/
 
 --------------------------------------------------
